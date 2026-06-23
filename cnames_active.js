@@ -2291,6 +2291,7 @@ var cnames_active = {
   "nice": "gcsboss.github.io/nice",
   "nicetix": "indus.github.io/nicetix",
   "nightcord": "rellylegend.github.io/nightcord",
+  "nigersaurus": "dorobird.github.io/nigersaurus_store",
   "nikita": "adaltas.github.io/node-nikita",
   "nikmartin": "nikmartin.github.io",
   "nima": "nimaw.github.io",
